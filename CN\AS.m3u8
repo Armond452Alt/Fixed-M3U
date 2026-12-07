@@ -3,7 +3,7 @@
 # --- WORKING / ONLINE STREAMS ---
 #EXTINF:-1 tvg-id="CartoonNetwork.pk" tvg-name="Cartoon Network Pakistan" group-title="Kids",CARTOON NETWORK PAKISTAN (MJUNOON)
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
-#EXTINF:-1 tvg-id="CartoonNetworkEast.us" tvg-logo="https://cdn.brandfetch.io/idFmMXJiW_/theme/dark/logo.svg?c=1dxbfHSJFAPEGdCLU4o5B" group-title="Animation",Cartoon Network East (720p)
+#EXTINF:-1 tvg-id="CartoonNetworkEast.us" tvg-logo="https://cdn.brandfetch.io/idFmMXJiW_/w/820/h/491/theme/dark/logo.png?c=1dxbfHSJFAPEGdCLU4o5B" group-title="Animation",Cartoon Network East (720p)
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
 #EXTINF:-1 group-title="Comedy Central" tvg-id="comedycentral.us" tvg-logo="https://cdn.brandfetch.io/idEjpV-1pI/theme/dark/logo.svg?c=1dxbfHSJFAPEGdCLU4o5B",Comedy Central 720p 
 https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8
