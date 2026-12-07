@@ -264,7 +264,7 @@ http://200.115.120.1:8000/play/ca001/index.m3u8
 #EXTINF:-1 tvg-id="VeaCanal.la" tvg-logo="" group-title="Latin America",Vea Canal LATAM
 http://200.115.120.1:8000/play/ca087/index.m3u8
 
-#EXTINF:-1 tvg-id="CartoonNetwork.tr" tvg-logo="https://cdn.freebiesupply.com/logos/thumbs/1x/comedy-central-4-logo.png" group-title="International",Cartoon Network Turkey (720p)
+#EXTINF:-1 tvg-id="CartoonNetwork.tr" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/cartoon-network-1-logo-black-and-white.png" group-title="International",Cartoon Network Turkey (720p)
 http://463758a0.ucomist.net/iptv/42L7TCH8YYKLBRHNPV52HBRN/6846/index.m3u8
 
 #EXTINF:-1 tvg-id="AMC.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/34/AMC_logo_2019.svg" group-title="Entertainment",AMC East (720p60 HD)
@@ -273,12 +273,12 @@ https://dlstreams.onrender.com/api/stream/303.m3u8?server=stream
 #EXTINF:-1 tvg-id="ID.us" tvg-logo="" group-title="Entertainment",Investigation Discovery
 http://212.5.144.156:8080/id/index.m3u8
 
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Poland" tvg-logo="https://cdn.freebiesupply.com/logos/thumbs/1x/comedy-central-4-logo.png" group-title="Kids",Cartoon Network Poland HD
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Poland" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/cartoon-network-1-logo-black-and-white.png" group-title="Kids",Cartoon Network Poland HD
 http://92.114.85.87:8007/play/a009/index.m3u8
 
 #EXTINF:-1 tvg-id="Boomerang.ru" tvg-logo="" group-title="Kids",Boomerang Russia
 http://iptv.prosto.tv:7000/ch208/video.m3u8
 
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-logo="https://cdn.freebiesupply.com/logos/thumbs/1x/comedy-central-4-logo.png" tvg-name="Cartoon Network UK" group-title="Kids",CARTOON NETWORK CEE (UKRAINE / UK
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/cartoon-network-1-logo-black-and-white.png" tvg-name="Cartoon Network UK" group-title="Kids",CARTOON NETWORK CEE (UKRAINE / UK
 http://31.43.191.140:8008/sunshine/9ey84h6Kg1siUGUZF4Mk_kFeGZYIXOm2a6yv_B2oQO4HbWsLBXTZO4w8xCk52oWUMG07Du6C45K-K6Qfso3PKvUS36-63CxrAmtyqA4niEQKJk-SFkHeBIZFZx9w80ugKgyrow0zhkgkE11pccWiqBB-kdwJ3ZB92R9Mby0VKm4F7p7jGlI1R0SvjygOn6Xvz_P0DN6Kp2tbS6JaDjrYoTGRsiMeDwGgHaGI9kryy4TDFnP42FXbgjU4cNl8wbFl/hls/index.m3u8
 
