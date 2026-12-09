@@ -282,3 +282,7 @@ http://iptv.prosto.tv:7000/ch208/video.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/cartoon-network-1-logo-black-and-white.png" tvg-name="Cartoon Network UK" group-title="Kids",CARTOON NETWORK CEE (UKRAINE / UK
 http://31.43.191.140:8008/sunshine/9ey84h6Kg1siUGUZF4Mk_kFeGZYIXOm2a6yv_B2oQO4HbWsLBXTZO4w8xCk52oWUMG07Du6C45K-K6Qfso3PKvUS36-63CxrAmtyqA4niEQKJk-SFkHeBIZFZx9w80ugKgyrow0zhkgkE11pccWiqBB-kdwJ3ZB92R9Mby0VKm4F7p7jGlI1R0SvjygOn6Xvz_P0DN6Kp2tbS6JaDjrYoTGRsiMeDwGgHaGI9kryy4TDFnP42FXbgjU4cNl8wbFl/hls/index.m3u8
 
+#EXTINF:-1 tvg-id="FXX" tvg-name="FXX" group-title="Entertainment",FXX
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246
+#EXTVLCOPT:http-referrer=https://tvnow.st
+https://cache0.wonvt.st/live/110fynw1a68kro18sxusr/master.m3u8
