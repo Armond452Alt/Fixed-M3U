@@ -298,3 +298,6 @@ https://hls.shegu.net/39449003.m3u8?sign=7877a2054ce3526a7d0e8aebfc6cca2bf5b4c41
 
 #EXTINF:-1 tvg-id="XMen97" tvg-name="X-Men '97 S02E06 - Danger.exe" tvg-logo="" group-title="Amazon",X-Men '97 S02E06 - Danger.exe
 https://hls.shegu.net/39317286.m3u8?sign=ed6c7b0c14dc2d20565ab7ec57dcb69f8d5d9d2bHs5&t=1796916282&client=febbox&KEY7=febbox_oauth_file_get_play_url_user&KEY8=2563798&IP=2a06:98c0:3600::103
+
+#EXTINF:-1 tvg-id="XMen97" tvg-name="X-Men '97 S02E05 - Weapon X, Lies, and DVDs" tvg-logo="" group-title="Amazon",X-Men '97 S02E05 - Weapon X, Lies, and DVDs
+https://hls.shegu.net/39561224.m3u8?sign=8961b3c7338171db2770f8f118c427eb409c41c0Hs5&t=1796917674&client=febbox&KEY7=febbox_oauth_file_get_play_url_user&KEY8=2536089&IP=2a06:98c0:3600::103
