@@ -287,8 +287,12 @@ http://31.43.191.140:8008/sunshine/9ey84h6Kg1siUGUZF4Mk_kFeGZYIXOm2a6yv_B2oQO4Hb
 #EXTVLCOPT:http-referrer=https://tvnow.st
 https://cache0.wonvt.st/live/110fynw1a68kro18sxusr/master.m3u8
 
-#EXTINF:-1 tvg-id="XMen97" tvg-name="X-Men '97 S02E09" tvg-logo="" group-title="Amazon",X-Men '97
+#EXTINF:-1 tvg-id="XMen97" tvg-name="X-Men '97 SO2EO9
+Survival of the Fittest" tvg-logo="" group-title="Amazon",X-Men '97
 https://hls.shegu.net/39607417.m3u8?sign=f13c2953fe0ef54194470340a31e085f93872221H02&t=1796907217&client=febbox&KEY7=febbox_oauth_file_get_play_url_user&KEY8=2485583&IP=2a06:98c0:3600::103
 
 #EXTINF:-1 tvg-id="XMen97" tvg-name="X-Men '97 S02E08 - The Dead Man's Hand" tvg-logo="" group-title="Amazon",X-Men '97 S02E08 - The Dead Man's Hand
-https://hls.shegu.net/39561312.m3u8?sign=6f9329d0052fabc4ffbb60cae9b8c281f4fb5fceH02&t=1796908602&client=febbox&KEY7=febbox_oauth_file_get_play_url_user&KEY8=2491891&IP=2a06:98c0:3600::103l
+https://hls.shegu.net/39561312.m3u8?sign=6f9329d0052fabc4ffbb60cae9b8c281f4fb5fceH02&t=1796908602&client=febbox&KEY7=febbox_oauth_file_get_play_url_user&KEY8=2491891&IP=2a06:98c0:3600::103
+
+#EXTINF:-1 tvg-id="XMen97" tvg-name="X-Men '97 S02E07 - Strange Land, Savage Heart" tvg-logo="" group-title="Amazon",X-Men '97 S02E07 - Strange Land, Savage Heart
+https://hls.shegu.net/39449003.m3u8?sign=7877a2054ce3526a7d0e8aebfc6cca2bf5b4c414H02&t=1796915741&client=febbox&KEY7=febbox_oauth_file_get_play_url_user&KEY8=2592623&IP=2a06:98c0:3600::103
