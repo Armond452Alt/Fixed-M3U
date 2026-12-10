@@ -304,3 +304,6 @@ https://hls.shegu.net/39561224.m3u8?sign=8961b3c7338171db2770f8f118c427eb409c41c
 
 #EXTINF:-1 tvg-id="XMen97" tvg-name="X-Men '97 S02E04 - Rise of Apocalypse: Part II" tvg-logo="" group-title="Amazon",X-Men '97 S02E04 - Rise of Apocalypse: Part II
 https://hls.shegu.net/39194166.m3u8?sign=c5646b09feb932885d8a0262e37444b149b1b611H02&t=1796920186&client=febbox&KEY7=febbox_oauth_file_get_play_url_user&KEY8=2590029&IP=2a06:98c0:3600::103
+
+#EXTINF:-1 tvg-id="XMen97" tvg-name="X-Men '97 S02E03 - Rise of Apocalypse: Part 1" tvg-logo="" group-title="Amazon",X-Men '97 S02E03 - Rise of Apocalypse: Part 1
+https://hls.shegu.net/39172353.m3u8?sign=8893802dccabfe845bcbc8ff6b9e2268d22673d1Hs5&t=1796920584&client=febbox&KEY7=febbox_oauth_file_get_play_url_user&KEY8=2562955&IP=2a06:98c0:3600::103
