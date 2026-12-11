@@ -282,9 +282,8 @@ http://iptv.prosto.tv:7000/ch208/video.m3u8
 http://31.43.191.140:8008/sunshine/9ey84h6Kg1siUGUZF4Mk_kFeGZYIXOm2a6yv_B2oQO4HbWsLBXTZO4w8xCk52oWUMG07Du6C45K-K6Qfso3PKvUS36-63CxrAmtyqA4niEQKJk-SFkHeBIZFZx9w80ugKgyrow0zhkgkE11pccWiqBB-kdwJ3ZB92R9Mby0VKm4F7p7jGlI1R0SvjygOn6Xvz_P0DN6Kp2tbS6JaDjrYoTGRsiMeDwGgHaGI9kryy4TDFnP42FXbgjU4cNl8wbFl/hls/index.m3u8
 
 #EXTINF:-1 tvg-id="FXX" tvg-name="FXX" group-title="Entertainment",FXX
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246
-#EXTVLCOPT:http-referrer=https://tvnow.st
-https://cache0.wonvt.st/live/110fynw1a68kro18sxusr/master.m3u8
+https://cache0.wonvt.st/live/110fynw1a68kro18sxusr/master.m3u8|User-Agent=Mozilla/5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit/537.36%20(KHTML%2C%20like%20Gecko)%20Chrome/81.0.4044.138%20Safari/537.36%20Edge/12.246&Referer=https://tvnow.st
+
 
 #EXTINF:-1 tvg-id="XMen97" tvg-name="X-Men '97 SO2EO9 - Survival of the Fittest" tvg-logo="" group-title="Amazon",X-Men '97
 https://v.lumenbox.top/v/34c501662af59066ad795fd6/1920x1080/index.m3u8
